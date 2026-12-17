@@ -1,0 +1,8 @@
+Use case: illustration-story. Asset: original finished cartoon for ejsears/wireforge PR #1 "Add regression test for no-space downloads".
+Three horizontal panels, warm hand-inked watercolor with a playful cable workshop and a little browser-robot. Characters generic original engineer and robot. Focus on a regression test for downloaded TOML filenames replacing spaces with underscores. This PR adds browser download-flow test coverage for an existing filename change, rather than originating every part of the implementation.
+Title exactly "wireforge PR #1".
+Panel1: Robot tries to carry letter tiles spelling exactly "My Cable.toml"; it drops through the gap between the words into a tiny safe foam pit. Robot says exactly "Mind the gap!"
+Panel2: Engineer places a sturdy underscore bridge between the two words, which now read exactly "My_Cable.toml". Engineer says exactly "The fix was already there."
+Panel3: Robot as a cheerful safety inspector repeatedly rolls a tiny download cart across the underscore, with clipboard marked exactly "Regression test". Robot says exactly "I'm making sure it stays there."
+Footer exactly "Browser download regression coverage for filename normalization."
+Precise filename lettering, clear panels and balloons. The gap is a visual joke only, not a claim about an actual download failure mechanism. No test counts, green CI, merge or deployment success badges. No actual wiring schematic, electrical safety instruction, brands or secrets.
